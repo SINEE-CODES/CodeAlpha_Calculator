@@ -152,3 +152,11 @@ button:focus-visible {
   color: #888;
   border-bottom: none;
 }
+@media (min-width: 900px) {
+  .history {
+    position: fixed;
+    top: 30px;
+    right: 30px;
+    margin-top: 0;
+  }
+}
