@@ -1,6 +1,8 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>My Calculator</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -31,8 +33,17 @@
       <button class="clear">C</button>
       <button class="operator">+</button>
 
+      <button class="backspace">⌫</button>
       <button class="equals">=</button>
     </div>
+  </div>
+
+  <div class="history">
+    <div class="history-header">
+      <h2>History</h2>
+      <button id="clear-history">Clear</button>
+    </div>
+    <ul id="history-list"></ul>
   </div>
 
   <script src="script.js"></script>
